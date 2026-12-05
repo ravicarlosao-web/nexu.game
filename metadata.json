@@ -1,0 +1,6 @@
+{
+  "name": "Nexus TI — Simulador de Escritório 3D",
+  "description": "Gerencie seu próprio escritório de tecnologia em 3D: feche contratos, contrate desenvolvedores, atualize computadores, contrate inteligências artificiais, negocie empréstimos bancários e desbloqueie tecnologias avançadas.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
